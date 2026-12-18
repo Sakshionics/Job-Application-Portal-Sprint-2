@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T09:55:10 IST" name="Job Application Automation Suite" finished-at="2026-12-18T09:55:49 IST" duration-ms="38695">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T09:55:10 IST" name="Job Portal Tests" finished-at="2026-12-18T09:55:49 IST" duration-ms="38695">
+      <class name="com.jobportal.tests.JobApplicationFormTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:17 IST" name="setup" finished-at="2026-12-18T09:55:24 IST" duration-ms="6619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterApplicantDetails()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:24 IST" name="enterApplicantDetails" finished-at="2026-12-18T09:55:24 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterApplicantDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:24 IST" name="tearDown" finished-at="2026-12-18T09:55:24 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:24 IST" name="setup" finished-at="2026-12-18T09:55:27 IST" duration-ms="2502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="selectDeclaration()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:27 IST" name="selectDeclaration" finished-at="2026-12-18T09:55:27 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDeclaration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:27 IST" name="tearDown" finished-at="2026-12-18T09:55:27 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:27 IST" name="setup" finished-at="2026-12-18T09:55:30 IST" duration-ms="2414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="selectJobDetails()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:30 IST" name="selectJobDetails" finished-at="2026-12-18T09:55:30 IST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectJobDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationFormTest@3cd3e762]" started-at="2026-12-18T09:55:30 IST" name="tearDown" finished-at="2026-12-18T09:55:30 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jobportal.tests.JobApplicationFormTest -->
+      <class name="com.jobportal.tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:10 IST" name="setup" finished-at="2026-12-18T09:55:14 IST" duration-ms="4166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyHeading()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:14 IST" name="verifyHeading" finished-at="2026-12-18T09:55:14 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHeading -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:14 IST" name="tearDown" finished-at="2026-12-18T09:55:14 IST" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:14 IST" name="setup" finished-at="2026-12-18T09:55:17 IST" duration-ms="2521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:17 IST" name="verifyPageTitle" finished-at="2026-12-18T09:55:17 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.HomePageTest@13c9d689]" started-at="2026-12-18T09:55:17 IST" name="tearDown" finished-at="2026-12-18T09:55:17 IST" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jobportal.tests.HomePageTest -->
+      <class name="com.jobportal.tests.ValidationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.ValidationTest@1fa121e2]" started-at="2026-12-18T09:55:30 IST" name="setup" finished-at="2026-12-18T09:55:33 IST" duration-ms="3272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkNameRequired()[pri:0, instance:com.jobportal.tests.ValidationTest@1fa121e2]" started-at="2026-12-18T09:55:33 IST" name="checkNameRequired" finished-at="2026-12-18T09:55:33 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkNameRequired -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.ValidationTest@1fa121e2]" started-at="2026-12-18T09:55:34 IST" name="tearDown" finished-at="2026-12-18T09:55:34 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jobportal.tests.ValidationTest -->
+      <class name="com.jobportal.tests.EndToEndTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.EndToEndTest@4116aac9]" started-at="2026-12-18T09:55:45 IST" name="setup" finished-at="2026-12-18T09:55:48 IST" duration-ms="2984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="completeApplication()[pri:0, instance:com.jobportal.tests.EndToEndTest@4116aac9]" started-at="2026-12-18T09:55:48 IST" name="completeApplication" finished-at="2026-12-18T09:55:48 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeApplication -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.EndToEndTest@4116aac9]" started-at="2026-12-18T09:55:48 IST" name="tearDown" finished-at="2026-12-18T09:55:49 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jobportal.tests.EndToEndTest -->
+      <class name="com.jobportal.tests.JobApplicationDataTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:34 IST" name="setup" finished-at="2026-12-18T09:55:37 IST" duration-ms="2808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkApplicantName(java.lang.String)[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:37 IST" name="checkApplicantName" data-provider="names" finished-at="2026-12-18T09:55:37 IST" duration-ms="206" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Kerri Gonsalves]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkApplicantName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:37 IST" name="tearDown" finished-at="2026-12-18T09:55:37 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:37 IST" name="setup" finished-at="2026-12-18T09:55:41 IST" duration-ms="4353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkApplicantName(java.lang.String)[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:41 IST" name="checkApplicantName" data-provider="names" finished-at="2026-12-18T09:55:41 IST" duration-ms="187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John Battel]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkApplicantName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:41 IST" name="tearDown" finished-at="2026-12-18T09:55:42 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:42 IST" name="setup" finished-at="2026-12-18T09:55:45 IST" duration-ms="2782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkApplicantName(java.lang.String)[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:45 IST" name="checkApplicantName" data-provider="names" finished-at="2026-12-18T09:55:45 IST" duration-ms="135" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Smith Joh]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkApplicantName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jobportal.tests.JobApplicationDataTest@7eac9008]" started-at="2026-12-18T09:55:45 IST" name="tearDown" finished-at="2026-12-18T09:55:45 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jobportal.tests.JobApplicationDataTest -->
+    </test> <!-- Job Portal Tests -->
+  </suite> <!-- Job Application Automation Suite -->
+</testng-results>
